@@ -14,7 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Tap this checkout
-        run: brew tap fjcp-au/public "$GITHUB_WORKSPACE"
+        run: |
+          brew tap fjcp-au/public "$GITHUB_WORKSPACE"
+          brew trust fjcp-au/public
       - name: Style
         run: brew style fjcp-au/public
       - name: Audit
