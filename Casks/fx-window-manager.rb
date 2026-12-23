@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "fx-window-manager" do
-  version "1.2.2"
-  sha256 "514159507fd09cde058753fa0250d8267e20cbbb8ee10df012dfc256162493c2"
+  version "1.2.3"
+  sha256 "ec9929a9f73272cb35df12c917235fb5957b6731797de78a8cffb88e1e0fbab7"
 
   url "https://github.com/fjcp-au/fx-window-manager/releases/download/v#{version}/fx-window-manager-#{version}.zip"
   name "fx-window-manager"
