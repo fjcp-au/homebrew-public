@@ -21,3 +21,5 @@ jobs:
         run: brew style fjcp-au/public
       - name: Audit
         run: brew audit --cask --tap fjcp-au/public
+      - name: Audit formulae
+        run: brew audit --formula --tap fjcp-au/public
