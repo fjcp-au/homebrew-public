@@ -19,3 +19,8 @@ brew upgrade --cask fx-window-manager   # to update
 
 - Installing by the full name taps `fjcp-au/public` and trusts the cask as it goes
 - The apps are not notarized, so each cask removes macOS's quarantine flag after installing
+
+
+## Licence
+
+MIT, in [LICENSE](LICENSE); each app has its own.
