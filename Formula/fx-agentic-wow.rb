@@ -1,8 +1,8 @@
 class FxAgenticWow < Formula
   desc "Ways of working for the agents of the fx-agents suite"
   homepage "https://github.com/fjcp-au/fx-agentic-wow"
-  url "https://github.com/fjcp-au/fx-agentic-wow/releases/download/v0.1.0/fx-agentic-wow-0.1.0.tar.gz"
-  sha256 "b661ae708e0daa744987364548778ba4654c454417a05aa683fcc89bf78d39da"
+  url "https://github.com/fjcp-au/fx-agentic-wow/releases/download/v0.1.1/fx-agentic-wow-0.1.1.tar.gz"
+  sha256 "0e18e957cb370745e8fcc5e54228bccfade0313fde839be96aa28abc7a3e09cf"
   license "MIT"
 
   def install
@@ -12,6 +12,6 @@ class FxAgenticWow < Formula
   end
 
   test do
-    assert_equal "0.1.0\n", (share/"fx-agentic-wow/VERSION").read
+    assert_equal "0.1.1\n", (share/"fx-agentic-wow/VERSION").read
   end
 end
